@@ -12,13 +12,12 @@ st.set_page_config(page_title=config.APP_NAME, page_icon=Image.open(config.LOGO_
                    initial_sidebar_state="expanded")
 
 PAGES = {
-    "assistant": st.Page("pages/1_AI_Business_Assistant.py", title="AI Business Assistant", icon="💬", url_path="assistant"),
-       "marketing": st.Page("pages/2_AI_Marketing_Studio.py", title="AI Marketing Studio", icon="📣", url_path="marketing"),
-    "inventory": st.Page("3_Inventory_Management.py", title="Inventory Management", icon="📦", url_path="inventory"),
-   "analytics": st.Page("pages/4_Sales_Profit_Analytics.py", title="Sales Analytics", icon="📈", url_path="analytics"),
-    "customers": st.Page("5_Customer_Management.py", title="Customer Management", icon="👥", url_path="customers"),
-    "advisor": st.Page("6_Business_Growth_Advisor.py", title="Business Growth Advisor", icon="🚀", url_path="advisor"),
-}
+    "assistant": st.Page("pages/1_AI_Business_Assistant.py", title="AI Business Assistant"),
+"marketing": st.Page("pages/2_AI_Marketing_Studio.py", title="AI Marketing Studio"),
+"inventory": st.Page("pages/3_Inventory_Management.py", title="Inventory Management"),
+"analytics": st.Page("pages/4_Sales_Profit_Analytics.py", title="Sales Analytics"),
+"customers": st.Page("pages/5_Customer_Management.py", title="Customer Management"),
+"advisor": st.Page("pages/6_Business_Growth_Advisor.py", title="Business Growth Advisor"),
 SHORTCUTS = [
     ("assistant", "Ask questions about sales, stock and expenses in plain language."),
     ("marketing", "Generate captions, ads and WhatsApp messages in seconds."),
