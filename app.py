@@ -18,6 +18,7 @@ PAGES = {
 "analytics": st.Page("pages/4_Sales_Profit_Analytics.py", title="Sales Analytics"),
 "customers": st.Page("pages/5_Customer_Management.py", title="Customer Management"),
 "advisor": st.Page("pages/6_Business_Growth_Advisor.py", title="Business Growth Advisor"),
+}
 SHORTCUTS = [
     ("assistant", "Ask questions about sales, stock and expenses in plain language."),
     ("marketing", "Generate captions, ads and WhatsApp messages in seconds."),
