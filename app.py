@@ -15,7 +15,7 @@ PAGES = {
     "assistant": st.Page("pages/1_AI_Business_Assistant.py", title="AI Business Assistant", icon="💬", url_path="assistant"),
     "marketing": st.Page("pages/2_AI_Marketing_Studio.py", title="AI Marketing Studio", icon="📣", url_path="marketing"),
     "inventory": st.Page("pages/3_Inventory_Management.py", title="Inventory Management", icon="📦", url_path="inventory"),
-    "analytics": st.Page("pages/4_Sales_Analytics.py", title="Sales Analytics", icon="📈", url_path="analytics"),
+    "analytics": st.Page("4_Sales_Analytics.py", title="Sales Analytics", icon="📈", url_path="analytics"),
     "customers": st.Page("pages/5_Customer_Management.py", title="Customer Management", icon="👥", url_path="customers"),
     "advisor": st.Page("pages/6_Business_Growth_Advisor.py", title="Business Growth Advisor", icon="🚀", url_path="advisor"),
 }
